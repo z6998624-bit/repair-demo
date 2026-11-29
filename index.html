@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алексей Ковалёв — Ремонт компьютеров, ноутбуков и телефонов</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            border-bottom: 1px solid #334155;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .status-badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.15);
+            color: #34d399;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+        header h1 {
+            font-size: 34px;
+            margin-bottom: 14px;
+            line-height: 1.2;
+            color: #ffffff;
+        }
+        header p {
+            font-size: 18px;
+            max-width: 620px;
+            margin: 0 auto 30px;
+            color: #94a3b8;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: #ffffff;
+            padding: 15px 30px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            transition: background-color 0.2s, transform 0.2s;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+        }
+        .btn:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+        section {
+            margin: 45px 0;
+        }
+        h2 {
+            font-size: 26px;
+            margin-bottom: 24px;
+            text-align: center;
+            color: #ffffff;
+        }
+        .advantages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+        .adv-item {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid #334155;
+        }
+        .adv-item strong {
+            display: block;
+            font-size: 17px;
+            color: #60a5fa;
+            margin-bottom: 6px;
+        }
+        .adv-item span {
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+        .price-list {
+            background: #1e293b;
+            border-radius: 16px;
+            border: 1px solid #334155;
+            overflow: hidden;
+        }
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 24px;
+            border-bottom: 1px solid #334155;
+            gap: 15px;
+        }
+        .price-row:last-child {
+            border-bottom: none;
+        }
+        .service-name {
+            font-weight: 600;
+            font-size: 16px;
+            color: #f1f5f9;
+        }
+        .service-desc {
+            font-size: 13px;
+            color: #94a3b8;
+            margin-top: 2px;
+        }
+        .service-cost {
+            font-weight: 800;
+            font-size: 18px;
+            color: #34d399;
+            white-space: nowrap;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #1d4ed8, #1e40af);
+            padding: 40px 24px;
+            border-radius: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .cta-box h2 {
+            margin-bottom: 10px;
+        }
+        .cta-box p {
+            color: #dbeafe;
+            margin-bottom: 24px;
+            max-width: 520px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn-white {
+            background-color: #ffffff;
+            color: #1e3a8a;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+        .btn-white:hover {
+            background-color: #f1f5f9;
+        }
+        footer {
+            text-align: center;
+            padding: 24px;
+            font-size: 14px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <span class="status-badge">Выезд на дом по городу • Гарантия до 12 месяцев</span>
+            <h1>Частный мастер по ремонту ПК, ноутбуков и смартфонов</h1>
+            <p>Быстро устраняю поломки, настраиваю Windows, чищу от пыли с заменой термопасты и меняю разбитые экраны. Без накруток сервисных центров.</p>
+            <a href="https://t.me" target="_blank" class="btn">Написать мастеру в Telegram</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <section>
+            <div class="advantages">
+                <div class="adv-item">
+                    <strong>Бесплатная диагностика</strong>
+                    <span>Точно назову причину поломки и итоговую цену до начала ремонта.</span>
+                </div>
+                <div class="adv-item">
+                    <strong>Работаю на выезде</strong>
+                    <span>Приеду в удобное время или приму технику в мастерской в день обращения.</span>
+                </div>
+                <div class="adv-item">
+                    <strong>Честные цены</strong>
+                    <span>Работаю сам на себя, поэтому ремонт обходится на 30–40% дешевле, чем в крупных сервисах.</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Популярные услуги и цены</h2>
+            <div class="price-list">
+                <div class="price-row">
+                    <div>
+                        <div class="service-name">Чистка ноутбука / ПК от пыли + замена термопасты</div>
+                        <div class="service-desc">Устранение шума, перегрева и тормозов в играх и программах</div>
+                    </div>
+                    <div class="service-cost">от 35 BYN</div>
+                </div>
+                <div class="price-row">
+                    <div>
+                        <div class="service-name">Установка и настройка Windows + драйверы</div>
+                        <div class="service-desc">Чистая система без вирусов, сохранение ваших личных файлов</div>
+                    </div>
+                    <div class="service-cost">30 BYN</div>
+                </div>
+                <div class="price-row">
+                    <div>
+                        <div class="service-name">Замена экрана или аккумулятора на смартфоне</div>
+                        <div class="service-desc">iPhone, Samsung, Xiaomi, Honor — запчасти в наличии и под заказ</div>
+                    </div>
+                    <div class="service-cost">от 45 BYN</div>
+                </div>
+                <div class="price-row">
+                    <div>
+                        <div class="service-name">Сборка ПК и апгрейд (установка SSD / ОЗУ)</div>
+                        <div class="service-desc">Подбор комплектующих под ваш бюджет и ускорение старого компьютера</div>
+                    </div>
+                    <div class="service-cost">от 40 BYN</div>
+                </div>
+                <div class="price-row">
+                    <div>
+                        <div class="service-name">Замена разъёма зарядки / ремонт после залития</div>
+                        <div class="service-desc">Пайка, восстановление контактов и проверка цепи питания</div>
+                    </div>
+                    <div class="service-cost">от 40 BYN</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="cta-box">
+            <h2>Сломался телефон или тормозит компьютер?</h2>
+            <p>Опишите проблему в Telegram — сразу сориентирую по стоимости и срокам ремонта.</p>
+            <a href="https://t.me" target="_blank" class="btn btn-white">Узнать стоимость ремонта</a>
+        </div>
+    </div>
+
+    <footer>
+        Демонстрационный сайт-визитка для портфолио
+    </footer>
+
+</body>
+</html>
